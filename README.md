@@ -12,9 +12,9 @@
 
 ## 👨‍💻 About Me
 
-- Independent Software Engineering Consultant
-- Overall experience of 10+ years
-- Building _[vertics.ai](https://vertics.ai)_ a search engine for AI (less like Perplexity, more like ElasticSearch)
+- Fractional CTO & Independent Software Engineering Consultant
+- Experience of 12+ years
+- Building _[shark-skills](https://github.com/tusharsrivastava/shark-skills)_ A Claude Code plugin that runs a session like an engineering team: an operator routes each task to a direct fix or to agents (code writer, debugger with real breakpoints, lead engineer), hooks guard secret files, and each release ships with an eval attestation.
 - Love to read a lot of medium articles
 
 ---
@@ -53,12 +53,6 @@ I am also _learning_:
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
 ![K8S](https://img.shields.io/badge/k8s-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Talos](https://img.shields.io/badge/talos-FF7300?style=flat&logo=talos&logoColor=white)
-
----
-
-### 📊 Top Languages Stats
-
-[![TopLang-Light](https://github-readme-stats.vercel.app/api/top-langs?username=tusharsrivastava&layout=donut&show_icons=true&hide_title=true&langs_count=6&hide=html,css&hide_border=true&theme=graywhite#gh-light-mode-only)](https://github.com/tusharsrivastava)
 
 ---
 
